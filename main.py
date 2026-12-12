@@ -38,7 +38,7 @@ def get_numbers_list():
 
 def main():
     while True:
-        print("\nКалькулятор")
+        print("\nПростой калькулятор")
         print("1. Сложение")
         print("2. Вычитание")
         print("3. Умножение")
