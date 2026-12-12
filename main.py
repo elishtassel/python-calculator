@@ -71,6 +71,10 @@ def main():
         elif choice == "5":
             nums = get_numbers_list()
             print(f"Среднее арифметическое: {sum(nums) / len(nums)}")
+        elif choice == '6':
+            print("\n*** Помощь ***")
+            print("1-5: арифметические операции и среднее значение.")
+            print("0: выход из программы.")
 
         else:
             print("Ошибка!! Пункт меню неправильно введен!")
