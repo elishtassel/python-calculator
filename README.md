@@ -60,3 +60,9 @@ docs/MARKDOWN_EXAMPLES.md
 
 Учебный проект по дисциплине «Программирование на языке высокого уровня». 
 Реализован студентом в рамках изучения основ разработки на Python и систем контроля версий Git.
+
+Для удобства работы с проектом используйте следующие инструкции: 
+https://github.com/elishtassel/python-calculator/blob/main/INSTALL.md — требования к системе и запуск программы.
+https://github.com/elishtassel/python-calculator/blob/main/USER_GUIDE.md — описание меню и примеры использования калькулятора.
+https://github.com/elishtassel/python-calculator/blob/main/TESTING.md — как запустить тесты и проверить корректность вычислений.
+https://github.com/elishtassel/python-calculator/blob/main/CHANGELOG.md — список этапов разработки.
