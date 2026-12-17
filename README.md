@@ -63,10 +63,8 @@ docs/MARKDOWN_EXAMPLES.md
 
 Для удобства работы с проектом используйте следующие инструкции: 
 
-https://github.com/elishtassel/python-calculator/blob/main/INSTALL.md — требования к системе и запуск программы.
-
-https://github.com/elishtassel/python-calculator/blob/main/USER_GUIDE.md — описание меню и примеры использования калькулятора.
-
-https://github.com/elishtassel/python-calculator/blob/main/TESTING.md — как запустить тесты и проверить корректность вычислений.
+*   [Установка и запуск] (INSTALL.md)
+*   [Руководство пользователя] (USER_GUIDE.md)
+*   [Тестирование проекта] (TESTING.md)
 
 https://github.com/elishtassel/python-calculator/blob/main/CHANGELOG.md — список этапов разработки.
