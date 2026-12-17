@@ -71,3 +71,7 @@ docs/MARKDOWN_EXAMPLES.md
 *   [Руководство пользователя](docs/USER_GUIDE.md)
 *   [Тестирование проекта](docs/TESTING.md)
 *   [История изменений](CHANGELOG.md) <!-- CHANGELOG.md лежит в корне, поэтому без docs/ -->
+
+## Дополнительная документация
+
+Подробная документация и ответы на вопросы доступны в **Wiki проекта**: [Перейти в Wiki](https://github.com/elishtassel/python-calculator/wiki)
